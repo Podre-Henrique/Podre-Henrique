@@ -108,6 +108,6 @@ Docker<br>
 
 # 🇧🇷 Brasil-sil-sil
 
-💸 1 Dólar (USD) = <strong>R$ 5,67</strong> &emsp;<small>[<i>Fonte: Banco Central do Brasil — acessado em 07/12/2026</i>]</small>
+💸 1 Dólar (USD) = <strong>R$ 5,77</strong> &emsp;<small>[<i>Fonte: Banco Central do Brasil — acessado em 08/12/2026</i>]</small>
 
 <br>
